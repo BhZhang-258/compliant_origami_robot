@@ -1,0 +1,39 @@
+
+render 1
+saveData 1
+totalTime 12
+deltaTime 5e-2
+plotStep 2
+
+
+YoungM 1e6
+Possion 0.0
+
+thickness 0.1
+density 1.0
+
+stol 1e-4
+forceTol 1e-4
+maxIter 10
+viscosity 10.0
+scaleRendering 0.4
+
+gVector -0.0 0.0 -0.0
+
+
+dBar 0.1
+contactstiffness 100.0
+mu = 0.0
+
+press 0.0
+d_press 0.0
+
+forceScale 0.0
+
+Hingestiffness 1e2
+# theta_bar_input 0
+
+
+
+BaVec 0.0 0.0 0.0 
+
