@@ -1,7 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Benchmark simulation of mechanical tests on finite tessellations of Miura origami
-Written by: Xuwen Li
+Benchmark simulation of mechanical tests on finite tessellations of Compliant origami
 
 Please run the following codes in Abaqus/CAE using File > Run script and select this python file,
 or run in ABAQUS command by typing: abaqus cae noGUI=detailedMiura.py
