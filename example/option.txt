@@ -1,5 +1,5 @@
 
-render 1
+render 0
 saveData 1
 totalTime 55
 deltaTime 1e-1

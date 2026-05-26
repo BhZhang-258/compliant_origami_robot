@@ -1,0 +1,21 @@
+# Build
+build/
+compile_commands.json
+
+# Simulation output
+example/output/
+
+# OS / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled objects
+*.o
+*.a
+*.so
+
+# Generated video
+*.mp4
